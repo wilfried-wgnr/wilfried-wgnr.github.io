@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wilfried Wagner - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Barre de progression du scroll -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Header de navigation -->
+    <header class="nav-header">
+        <div class="container nav-container">
+            <div class="nav-left">
+                <span class="nav-location">Vic-Fezensac, France</span>
+                <span class="nav-school">ISIS – Groupe INSA</span>
+            </div>
+            <div class="nav-right">
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="fr">FR</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="theme-toggle" id="themeToggle" aria-label="Changer de thème">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <img src="logos/photo-wilfried.jpg" alt="Wilfried Wagner" class="profile-photo">
+            
+            <h1 class="hero-title">Wilfried<br>Wagner</h1>
+            
+            <p class="hero-subtitle" data-fr="Étudiant en deuxième année de classe préparatoire intégrée - École d'Ingénieurs ISIS" data-en="Second-year student in integrated preparatory class - ISIS Engineering School">
+                Étudiant en deuxième année de classe préparatoire intégrée - École d'Ingénieurs ISIS
+            </p>
+            
+            <p class="hero-description" data-fr="Passionné par l'informatique et le domaine de la santé, je développe des compétences solides en programmation et systèmes d'information, avec une expérience concrète du terrain acquise à travers divers emplois saisonniers." data-en="Passionate about computer science and healthcare, I am developing solid skills in programming and information systems, with hands-on field experience gained through various seasonal jobs.">
+                Passionné par l'informatique et le domaine de la santé, je développe des compétences solides en programmation et systèmes d'information, avec une expérience concrète du terrain acquise à travers divers emplois saisonniers.
+            </p>
+
+            <div class="hero-actions">
+                <a href="documents/CV-Wilfried-Wagner.pdf" class="contact-button" download data-fr="Télécharger mon CV" data-en="Download my CV">Télécharger mon CV</a>
+                <a href="mailto:wilfried.wagner32@gmail.com" class="contact-link" data-fr="Me contacter" data-en="Contact me">Me contacter</a>
+            </div>
+
+            <div class="current-positions">
+                <div class="current-label" data-fr="Actuellement" data-en="Currently">Actuellement</div>
+                
+                <div class="position-card">
+                    <div class="position-logo">
+                        <img src="logos/logo-isis.png" alt="ISIS">
+                    </div>
+                    <div class="position-info">
+                        <h3 class="position-company"><a href="https://isis.univ-jfc.fr/" class="org-link" target="_blank">École d'Ingénieurs ISIS ↗</a></h3>
+                        <p class="position-role" data-fr="Étudiant en 2ème année" data-en="2nd year student">Étudiant en 2ème année</p>
+                        <p class="position-location" data-fr="Formation ingénieur · Castres" data-en="Engineering program · Castres">Formation ingénieur · Castres</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- À propos -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-fr="À propos" data-en="About">À propos</h2>
+            <div class="about-content">
+                <p class="about-text" data-fr="Étudiant en deuxième année de cycle préparatoire intégré à l'École d'Ingénieurs ISIS, je m'intéresse à l'informatique, aux technologies numériques et à leurs applications dans le domaine de la santé. Curieux et motivé, j'aime apprendre, expérimenter et concrétiser mes idées à travers des projets personnels." data-en="As a second-year student in the integrated preparatory cycle at ISIS Engineering School, I am interested in computer science, digital technologies and their applications in healthcare. Curious and motivated, I enjoy learning, experimenting and bringing my ideas to life through personal projects.">
+                    Étudiant en deuxième année de cycle préparatoire intégré à l'École d'Ingénieurs ISIS, je m'intéresse à l'informatique, aux technologies numériques et à leurs applications dans le domaine de la santé. Curieux et motivé, j'aime apprendre, expérimenter et concrétiser mes idées à travers des projets personnels.
+                </p>
+                <p class="about-text" data-fr="Mes expériences professionnelles variées m'ont appris à être polyvalent, autonome et à travailler en équipe. En parallèle de mes études, je développe mes compétences au travers de projets mêlant programmation, électronique et conception 3D, et je m'intéresse aussi à la création de projets numériques." data-en="My varied professional experiences have taught me to be versatile, autonomous and to work in a team. Alongside my studies, I develop my skills through projects combining programming, electronics and 3D design, and I am also interested in creating digital projects.">
+                    Mes expériences professionnelles variées m'ont appris à être polyvalent, autonome et à travailler en équipe. En parallèle de mes études, je développe mes compétences au travers de projets mêlant programmation, électronique et conception 3D, et je m'intéresse aussi à la création de projets numériques.
+                </p>
+                
+                <ul class="skills-list">
+                    <li data-fr="Autonomie et polyvalence" data-en="Autonomy and versatility">Autonomie et polyvalence</li>
+                    <li data-fr="Gestion opérationnelle" data-en="Operational management">Gestion opérationnelle</li>
+                    <li data-fr="Gestion des commandes fournisseurs" data-en="Supplier order management">Gestion des commandes fournisseurs</li>
+                    <li data-fr="Travail en équipe" data-en="Teamwork">Travail en équipe</li>
+                    <li data-fr="Sens de l'organisation" data-en="Organizational skills">Sens de l'organisation</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétences -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title" data-fr="Compétences" data-en="Skills">Compétences</h2>
+            <div class="skills-grid">
+                <div class="info-card">
+                    <div class="card-icon">⌨️</div>
+                    <h3 data-fr="Développement web" data-en="Web development">Développement web</h3>
+                    <div class="tag-list">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <p data-fr="Création et mise en forme de sites web, dont ce portfolio." data-en="Creation and styling of websites, including this portfolio.">Création et mise en forme de sites web, dont ce portfolio.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-icon">🐍</div>
+                    <h3 data-fr="Programmation" data-en="Programming">Programmation</h3>
+                    <div class="tag-list">
+                        <span>Python</span>
+                        <span class="tag-learning" data-fr="Java · en apprentissage" data-en="Java · learning">Java · en apprentissage</span>
+                        <span class="tag-learning" data-fr="SQL · en apprentissage" data-en="SQL · learning">SQL · en apprentissage</span>
+                    </div>
+                    <p data-fr="Pratique de Python et découverte de Java et SQL dans le cadre de ma formation." data-en="Practice of Python and discovery of Java and SQL as part of my training.">Pratique de Python et découverte de Java et SQL dans le cadre de ma formation.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-icon">🔌</div>
+                    <h3 data-fr="Électronique & systèmes embarqués" data-en="Electronics & embedded systems">Électronique & systèmes embarqués</h3>
+                    <div class="tag-list">
+                        <span>Arduino</span>
+                        <span data-fr="Capteurs" data-en="Sensors">Capteurs</span>
+                        <span data-fr="Prototypage" data-en="Prototyping">Prototypage</span>
+                    </div>
+                    <p data-fr="Programmation de cartes, intégration de capteurs et réalisation de prototypes." data-en="Board programming, sensor integration and prototype development.">Programmation de cartes, intégration de capteurs et réalisation de prototypes.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-icon">🧩</div>
+                    <h3 data-fr="Conception & fabrication" data-en="Design & manufacturing">Conception & fabrication</h3>
+                    <div class="tag-list">
+                        <span data-fr="Impression 3D" data-en="3D Printing">Impression 3D</span>
+                        <span data-fr="Modélisation 3D" data-en="3D Modeling">Modélisation 3D</span>
+                    </div>
+                    <p data-fr="Modélisation occasionnelle de pièces et fabrication de prototypes." data-en="Occasional modeling of parts and prototype manufacturing.">Modélisation occasionnelle de pièces et fabrication de prototypes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projets -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title" data-fr="Projets" data-en="Projects">Projets</h2>
+            <div class="projects-grid">
+                <!-- Projet Arduino -->
+                <div class="project-card">
+                    <div class="project-visual project-arduino">
+                        <span>ARDUINO</span>
+                        <span class="project-visual-sub" data-fr="Prototype · CPI 1re année · Projet académique" data-en="Prototype · CPI 1st year · Academic project">Prototype · CPI 1re année · Projet académique</span>
+                    </div>
+                    <div class="project-body">
+                        <h3 data-fr="Éthylomètre Arduino" data-en="Arduino Breathalyzer">Éthylomètre Arduino</h3>
+                        <p data-fr="Réalisation d'un éthylomètre avec une carte Arduino, un capteur et un boîtier conçu en impression 3D." data-en="Creation of a breathalyzer with an Arduino board, a sensor and a 3D-printed case.">Réalisation d'un éthylomètre avec une carte Arduino, un capteur et un boîtier conçu en impression 3D.</p>
+                        <ul class="project-details">
+                            <li data-fr="Intégration d'un capteur" data-en="Sensor integration">Intégration d'un capteur</li>
+                            <li data-fr="Programmation et traitement des mesures" data-en="Programming and measurement processing">Programmation et traitement des mesures</li>
+                            <li data-fr="Conception et fabrication du boîtier 3D" data-en="Design and manufacturing of the 3D case">Conception et fabrication du boîtier 3D</li>
+                        </ul>
+                        <div class="tag-list">
+                            <span>Arduino</span>
+                            <span data-fr="Électronique" data-en="Electronics">Électronique</span>
+                            <span>3D</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Passions & activités -->
+    <section id="passions" class="section">
+        <div class="container">
+            <h2 class="section-title" data-fr="Passions & activités" data-en="Passions & activities">Passions & activités</h2>
+            <div class="passions-grid">
+                <div class="info-card passion-card">
+                    <div class="passion-emoji">🎺</div>
+                    <h3 data-fr="Trompette" data-en="Trumpet">Trompette</h3>
+                    <span class="passion-period" data-fr="Depuis 2015" data-en="Since 2015">Depuis 2015</span>
+                    <p data-fr="Pratique au sein d'une harmonie, d'une fanfare et d'une banda, avec participation à des représentations. La musique m'apporte écoute, régularité, rigueur et esprit collectif." data-en="Practice within a wind orchestra, a brass band and a banda, with participation in performances. Music brings me listening, regularity, rigor and collective spirit.">Pratique au sein d'une harmonie, d'une fanfare et d'une banda, avec participation à des représentations. La musique m'apporte écoute, régularité, rigueur et esprit collectif.</p>
+                </div>
+
+                <div class="info-card passion-card">
+                    <div class="passion-emoji">🎸</div>
+                    <h3 data-fr="Guitare" data-en="Guitar">Guitare</h3>
+                    <span class="passion-period" data-fr="Depuis 2022" data-en="Since 2022">Depuis 2022</span>
+                    <p data-fr="Pratique personnelle de la guitare, qui me permet de développer ma créativité, d'explorer de nouveaux univers musicaux et d'apprendre à mon rythme." data-en="Personal practice of guitar, which allows me to develop my creativity, explore new musical universes and learn at my own pace.">Pratique personnelle de la guitare, qui me permet de développer ma créativité, d'explorer de nouveaux univers musicaux et d'apprendre à mon rythme.</p>
+                </div>
+
+                <div class="info-card passion-card">
+                    <div class="passion-emoji">🥋</div>
+                    <h3 data-fr="Judo" data-en="Judo">Judo</h3>
+                    <span class="passion-period" data-fr="Ceinture marron · Pratique passée" data-en="Brown belt · Past practice">Ceinture marron · Pratique passée</span>
+                    <p data-fr="Un parcours jusqu'à la ceinture marron qui m'a transmis discipline, respect, persévérance et maîtrise de soi." data-en="A journey to the brown belt that taught me discipline, respect, perseverance and self-control.">Un parcours jusqu'à la ceinture marron qui m'a transmis discipline, respect, persévérance et maîtrise de soi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expérience -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title" data-fr="Expérience" data-en="Experience">Expérience</h2>
+            
+            <div class="experience-toggle">
+                <button class="toggle-btn active" data-view="list" data-fr="Liste" data-en="List">Liste</button>
+                <button class="toggle-btn" data-view="timeline" data-fr="Timeline" data-en="Timeline">Timeline</button>
+            </div>
+
+            <!-- Vue Liste -->
+            <div class="experience-list view-list">
+                <div class="experience-item">
+                    <div class="experience-logo">
+                        <img src="logos/logo-france-rurale.png" alt="France Rurale">
+                    </div>
+                    <div class="experience-content">
+                        <h3 class="experience-title" data-fr="Employé libre service polyvalent" data-en="Versatile sales assistant">Employé libre service polyvalent</h3>
+                        <p class="experience-period" data-fr="Juillet 2026 – Août 2026 · 2 mois" data-en="July 2026 – August 2026 · 2 months">Juillet 2026 – Août 2026 · 2 mois</p>
+                        <p class="experience-company"><a href="https://www.pappers.fr/recherche?q=France%20Rurale%20Vic-Fezensac" class="org-link" target="_blank">France Rurale</a> · <span data-fr="Emploi saisonnier" data-en="Seasonal job">Emploi saisonnier</span> · Vic-Fezensac</p>
+                        <p class="experience-description" data-fr="Participation au fonctionnement quotidien du magasin : accueil client et encaissement en caisse, mise en rayon et réapprovisionnement des produits, rangement et organisation de l'espace de stockage, réalisation d'un pré-inventaire et suivi des stocks, participation à l'ouverture et à la fermeture du magasin, gestion des commandes fournisseurs, veille à la bonne tenue du point de vente." data-en="Participation in the daily operation of the store: customer reception and checkout, shelf stocking and replenishment, organization of storage space, pre-inventory and stock monitoring, participation in store opening and closing, supplier order management, ensuring good presentation of the point of sale.">
+                            Participation au fonctionnement quotidien du magasin : accueil client et encaissement en caisse, mise en rayon et réapprovisionnement des produits, rangement et organisation de l'espace de stockage, réalisation d'un pré-inventaire et suivi des stocks, participation à l'ouverture et à la fermeture du magasin, gestion des commandes fournisseurs, veille à la bonne tenue du point de vente.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-logo">
+                        <img src="logos/logo-ch-auch.png" alt="CH Auch en Gascogne">
+                    </div>
+                    <div class="experience-content">
+                        <h3 class="experience-title" data-fr="Stagiaire en informatique - DSI" data-en="IT Intern - IT Department">Stagiaire en informatique - DSI</h3>
+                        <p class="experience-period" data-fr="Mai 2026 – Juin 2026 · 1 mois" data-en="May 2026 – June 2026 · 1 month">Mai 2026 – Juin 2026 · 1 mois</p>
+                        <p class="experience-company"><a href="https://www.google.com/search?q=Centre+Hospitalier+Auch+en+Gascogne+site+officiel" class="org-link" target="_blank">Centre Hospitalier d'Auch en Gascogne</a> · <span data-fr="Stage" data-en="Internship">Stage</span> · Auch</p>
+                        <p class="experience-description" data-fr="Stage de découverte de l'entreprise au sein de la Direction des Systèmes d'Information (DSI). Découverte du fonctionnement des systèmes d'information hospitaliers, du support aux utilisateurs et de la gestion du parc informatique dans un environnement de santé." data-en="Company discovery internship in the IT Department (DSI). Discovery of hospital information systems, user support and computer park management in a healthcare environment.">
+                            Stage de découverte de l'entreprise au sein de la Direction des Systèmes d'Information (DSI). Découverte du fonctionnement des systèmes d'information hospitaliers, du support aux utilisateurs et de la gestion du parc informatique dans un environnement de santé.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-logo">
+                        <img src="logos/logo-earl-mille.png" alt="EARL DE MILLE">
+                    </div>
+                    <div class="experience-content">
+                        <h3 class="experience-title" data-fr="Ouvrier agricole saisonnier" data-en="Seasonal agricultural worker">Ouvrier agricole saisonnier</h3>
+                        <p class="experience-period" data-fr="Juillet 2025 – Août 2025 · 2 mois" data-en="July 2025 – August 2025 · 2 months">Juillet 2025 – Août 2025 · 2 mois</p>
+                        <p class="experience-company"><a href="https://www.pappers.fr/recherche?q=EARL%20DE%20MILLE%20Saint-Paul-de-Baise" class="org-link" target="_blank">EARL DE MILLE</a> · <span data-fr="Emploi saisonnier" data-en="Seasonal job">Emploi saisonnier</span> · Saint-Paul-de-Baïse</p>
+                        <p class="experience-description" data-fr="Écimage des plants de maïs et encadrement d'une équipe. Développement de compétences en gestion d'équipe et en travail agricole." data-en="Topping of corn plants and team supervision. Development of team management and agricultural work skills.">
+                            Écimage des plants de maïs et encadrement d'une équipe. Développement de compétences en gestion d'équipe et en travail agricole.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-logo">
+                        <img src="logos/logo-seguin.png" alt="SEGUIN EMILIE MARIE">
+                    </div>
+                    <div class="experience-content">
+                        <h3 class="experience-title" data-fr="Ouvrier agricole en maraîchage saisonnier" data-en="Seasonal market gardening worker">Ouvrier agricole en maraîchage saisonnier</h3>
+                        <p class="experience-period" data-fr="Juillet 2023 · 1 mois" data-en="July 2023 · 1 month">Juillet 2023 · 1 mois</p>
+                        <p class="experience-company"><a href="https://www.pappers.fr/recherche?q=SEGUIN%20EMILIE%20MARIE%20Rozes" class="org-link" target="_blank">SEGUIN EMILIE MARIE</a> · <span data-fr="Emploi saisonnier" data-en="Seasonal job">Emploi saisonnier</span> · Rozès</p>
+                        <p class="experience-description" data-fr="Plantations et récoltes des produits, commercialisation des produits sur les marchés. Première expérience professionnelle et découverte du monde agricole." data-en="Planting and harvesting of products, marketing of products at markets. First professional experience and discovery of the agricultural world.">
+                            Plantations et récoltes des produits, commercialisation des produits sur les marchés. Première expérience professionnelle et découverte du monde agricole.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vue Timeline -->
+            <div class="experience-timeline view-timeline" style="display: none;">
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-point" style="left: 10%;">
+                        <div class="timeline-logo">
+                            <img src="logos/logo-seguin.png" alt="SEGUIN">
+                        </div>
+                        <div class="timeline-info">
+                            <strong>SEGUIN</strong><br>
+                            <span data-fr="Ouvrier maraîchage" data-en="Market gardening">Ouvrier maraîchage</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-point" style="left: 40%;">
+                        <div class="timeline-logo">
+                            <img src="logos/logo-earl-mille.png" alt="EARL DE MILLE">
+                        </div>
+                        <div class="timeline-info">
+                            <strong>EARL DE MILLE</strong><br>
+                            <span data-fr="Ouvrier agricole" data-en="Agricultural worker">Ouvrier agricole</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-point" style="left: 70%;">
+                        <div class="timeline-logo">
+                            <img src="logos/logo-ch-auch.png" alt="CH Auch">
+                        </div>
+                        <div class="timeline-info">
+                            <strong>CH Auch</strong><br>
+                            <span data-fr="Stagiaire DSI" data-en="IT Intern">Stagiaire DSI</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-point" style="left: 90%;">
+                        <div class="timeline-logo">
+                            <img src="logos/logo-france-rurale.png" alt="France Rurale">
+                        </div>
+                        <div class="timeline-info">
+                            <strong>France Rurale</strong><br>
+                            <span data-fr="Employé libre service" data-en="Sales assistant">Employé libre service</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-years">
+                    <span>2023</span>
+                    <span>2024</span>
+                    <span>2025</span>
+                    <span>2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formation -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title" data-fr="Formation" data-en="Education">Formation</h2>
+            
+            <div class="education-item">
+                <div class="education-logo">
+                    <img src="logos/logo-isis.png" alt="ISIS">
+                </div>
+                <div class="education-content">
+                    <h3 class="education-title" data-fr="Ingénierie informatique et système d'information pour la santé" data-en="Computer engineering and information systems for health">
+                        Ingénierie informatique et système d'information pour la santé
+                    </h3>
+                    <p class="education-period" data-fr="Septembre 2025 – 2030" data-en="September 2025 – 2030">Septembre 2025 – 2030</p>
+                    <p class="education-school"><a href="https://isis.univ-jfc.fr/" class="org-link" target="_blank">École d'Ingénieurs ISIS</a> · Castres</p>
+                </div>
+            </div>
+
+            <div class="education-item">
+                <div class="education-logo">
+                    <img src="logos/logo-bossuet.png" alt="Lycée Bossuet">
+                </div>
+                <div class="education-content">
+                    <h3 class="education-title" data-fr="Baccalauréat général, Sciences physiques et mathématiques" data-en="General Baccalaureate, Physical sciences and mathematics">
+                        Baccalauréat général, Sciences physiques et mathématiques
+                    </h3>
+                    <p class="education-period" data-fr="Septembre 2022 – Juillet 2025" data-en="September 2022 – July 2025">Septembre 2022 – Juillet 2025</p>
+                    <p class="education-school"><a href="https://www.google.com/search?q=Lyc%C3%A9e+Bossuet+Condom+site+officiel" class="org-link" target="_blank">Lycée Général et Technologique Bossuet</a> · Condom</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer class="footer">
+        <div class="container">
+            <a href="mailto:wilfried.wagner32@gmail.com" class="contact-button" data-fr="Me contacter" data-en="Contact me">Me contacter</a>
+            <a href="documents/CV-Wilfried-Wagner.pdf" class="contact-link" download data-fr="Télécharger mon CV" data-en="Download my CV">Télécharger mon CV</a>
+            <a href="https://www.linkedin.com/in/wilfried-wagner" class="contact-link" target="_blank">LinkedIn ↗</a>
+        </div>
+    </footer>
+
+    <!-- Bouton retour en haut -->
+    <button class="back-to-top" id="backToTop" aria-label="Retour en haut">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
