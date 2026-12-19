@@ -2,7 +2,7 @@
 
 Mon portfolio personnel développé en **HTML/CSS/JavaScript vanilla**, présentant mon parcours, mes expériences et mes projets en tant qu'étudiant en école d'ingénieurs à **ISIS - Groupe INSA**.
 
-🌐 **Site en ligne** : [wilfried-wagner.github.io/portfolio](https://wilfried-wagner.github.io/)
+🌐 **Site en ligne** : [wilfried-wagner.github.io](https://wilfried-wagner.github.io/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
